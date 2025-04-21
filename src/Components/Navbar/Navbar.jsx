@@ -3,14 +3,14 @@ import { NavLink } from 'react-router';
 import logo from './../../assets/logo.png'
 
 const Navbar = () => {
-    const navLinks = <ul className='md:flex text-slate-700'>
-        <li><NavLink to={'/'}>Home</NavLink></li>
-        <li><NavLink to={'/blogs'}>Blogs</NavLink></li>
-        <li><NavLink to={'/bookings'}>My-Bookings</NavLink></li>
-        <li><NavLink to={'/contact'}>Contact US</NavLink></li>
+    const navLinks = <ul className='md:flex md:text-black text-md'>
+        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/'}>Home</NavLink></li>
+        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/bookings'}>My-Bookings</NavLink></li>
+        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/blogs'}>Blogs</NavLink></li>
+        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/contact'}>Contact US</NavLink></li>
     </ul>
     return (
-        <div className="navbar shadow-sm">
+        <div className="navbar shadow-sm plus-jakarta-font">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

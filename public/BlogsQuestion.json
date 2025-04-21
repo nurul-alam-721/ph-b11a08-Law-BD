@@ -1,0 +1,33 @@
+[
+    {
+      "id": "q1",
+      "question": "What is useState and how does it work in React?",
+      "answer": "useState is a React Hook that lets you add state to functional components. It returns an array with two elements: the current state value and a function to update it. When you call the update function, React re-renders the component with the new state.",
+      "date": "2025-04-21"
+    },
+    {
+      "id": "q2",
+      "question": "What is the purpose of useEffect in React?",
+      "answer": "useEffect is a Hook used to handle side effects in functional components. You can use it to run code after render, such as fetching data, directly updating the DOM, or setting up subscriptions. It can also clean up effects using a return function.",
+      "date": "2025-04-21"
+    },
+    {
+      "id": "q3",
+      "question": "What is a custom hook in React and when should you use one?",
+      "answer": "A custom hook is a JavaScript function that uses built-in React hooks to encapsulate reusable logic. You should use one when you want to extract and share logic between components, keeping them clean and DRY.",
+      "date": "2025-04-21"
+    },
+    {
+      "id": "q4",
+      "question": "Difference between controlled and uncontrolled components. Which one is better?",
+      "answer": "Controlled components are form elements where React manages their state. Uncontrolled components store their own state internally and are accessed via refs. Controlled components are generally preferred for better control and validation, though uncontrolled ones are simpler for quick or basic forms.",
+      "date": "2025-04-21"
+    },
+    {
+      "id": "q5",
+      "question": "Tell us something about useFormStatus() in React.",
+      "answer": "useFormStatus is a React Hook used with <form> and <button> elements in Server Actions to track the status of a form submission (like pending, success, or error). It helps in showing loading indicators or disabling buttons while submitting.",
+      "date": "2025-04-21"
+    }
+  ]
+  

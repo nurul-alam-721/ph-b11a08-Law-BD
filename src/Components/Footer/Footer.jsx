@@ -12,20 +12,12 @@ const Footer = () => {
           <NavLink to={"/"}>Law.BD</NavLink>
         </div>
       </div>
-      <ul className="md:flex text-white gap-10">
-        <li>
-          <NavLink to={"/"}>Home</NavLink>
-        </li>
-        <li>
-          <NavLink to={"/blogs"}>Blogs</NavLink>
-        </li>
-        <li>
-          <NavLink to={"/bookings"}>My-Bookings</NavLink>
-        </li>
-        <li>
-          <NavLink to={"/contact"}>Contact US</NavLink>
-        </li>
-      </ul>
+      <ul className='md:flex text-white text-md gap-10'>
+             <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/'}>Home</NavLink></li>
+             <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/bookings'}>My-Bookings</NavLink></li>
+             <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/blogs'}>Blogs</NavLink></li>
+             <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/contact'}>Contact US</NavLink></li>
+         </ul>
       <nav className="border-t border-gray-400 border-dashed w-full py-4">
         <div className="grid grid-flow-col gap-4 items-center">
           <a href=""><FaFacebook size={25} className="text-white"/></a>

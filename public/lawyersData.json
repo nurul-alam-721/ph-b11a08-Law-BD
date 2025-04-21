@@ -1,0 +1,123 @@
+[
+    {
+      "id": 1,
+      "image": "https://i.ibb.co.com/C5RjPYG5/lovepik-judge-of-male-lawyer-picture-500984308.jpg",
+      "name": "Malik Johnson",
+      "speciality": "Criminal-law",
+      "experience": "10+ years experience",
+      "licenseNumber": "BD12-4500",
+      "availability": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "consultationFee": "3500 BDT"
+    },
+    {
+      "id": 2,
+      "image": "https://i.ibb.co.com/BVdXqB4M/images-8.jpg",
+      "name": "Kwame Daniels",
+      "speciality": "Corporate-law",
+      "experience": "8+ years experience",
+      "licenseNumber": "BD34-9821",
+      "availability": "Sunday, Monday, Tuesday, Wednesday, Thursday",
+      "consultationFee": "4000 BDT"
+    },
+    {
+      "id": 3,
+      "image": "https://i.ibb.co.com/q3rYrZ70/theres-a-long-road-to-success-a-mature-male-lawyer-preparing-for-court-in-the-city-2-JJAX3-D.jpg",
+      "name": "Darnell Brooks",
+      "speciality": "Family-law",
+      "experience": "12+ years experience",
+      "licenseNumber": "BD56-7789",
+      "availability": "Monday, Tuesday, Wednesday",
+      "consultationFee": "3800 BDT"
+    },
+    {
+      "id": 4,
+      "image": "https://i.ibb.co.com/nsM6j0BV/stock-photo-happy-office-laptop-and-professional-man-legal-advocate-or-government-attorney-with-care.jpg",
+      "name": "Omar Abiola",
+      "speciality": "Tax-law",
+      "experience": "9+ years experience",
+      "licenseNumber": "BD78-6611",
+      "availability": "Tuesday, Wednesday, Thursday, Friday",
+      "consultationFee": "3700 BDT"
+    },
+    {
+      "id": 5,
+      "image": "https://i.ibb.co.com/fdFGgmmB/happy-mid-aged-business-man-260nw-2307212331.webp",
+      "name": "Jamal Okoye",
+      "speciality": "Immigration-law",
+      "experience": "11+ years experience",
+      "licenseNumber": "BD90-3412",
+      "availability": "Sunday, Monday, Tuesday",
+      "consultationFee": "4200 BDT"
+    },
+    {
+      "id": 6,
+      "image": "https://i.ibb.co.com/60qBNQ79/images-7.jpg",
+      "name": "Terrence Cole",
+      "speciality": "Intellectual-property",
+      "experience": "7+ years experience",
+      "licenseNumber": "BD11-2233",
+      "availability": "Monday, Tuesday, Wednesday, Thursday",
+      "consultationFee": "3900 BDT"
+    },
+    {
+      "id": 7,
+      "image": "https://i.ibb.co.com/35Jg8bST/adult-successful-confident-employee-business-260nw-2423199809.webp",
+      "name": "Isaac Mwangi",
+      "speciality": "Human-rights-law",
+      "experience": "13+ years experience",
+      "licenseNumber": "BD22-5566",
+      "availability": "Wednesday, Thursday, Friday",
+      "consultationFee": "3400 BDT"
+    },
+    {
+      "id": 8,
+      "image": "https://i.ibb.co.com/ZpGx02LW/images-6.jpg",
+      "name": "Leroy Washington",
+      "speciality": "Banking-law",
+      "experience": "6+ years experience",
+      "licenseNumber": "BD33-8899",
+      "availability": "Sunday, Monday, Tuesday, Wednesday",
+      "consultationFee": "3300 BDT"
+    },
+    {
+      "id": 9,
+      "image": "https://i.ibb.co.com/svS1rV5q/i-Stock-1301505015-e1737665430852.jpg",
+      "name": "Elijah Mensah",
+      "speciality": "Civil-litigation",
+      "experience": "14+ years experience",
+      "licenseNumber": "BD44-6677",
+      "availability": "Monday, Tuesday, Wednesday, Thursday, Friday",
+      "consultationFee": "3500 BDT"
+    },
+    {
+      "id": 10,
+      "image": "https://i.ibb.co.com/GDdrKGK/1502076-Lawyer-Style-Men-Blog-Post-Hero-Image-1200-X630-120522.webp",
+      "name": "DeShawn Blake",
+      "speciality": "Environmental-law",
+      "experience": "10+ years experience",
+      "licenseNumber": "BD55-4321",
+      "availability": "Tuesday, Wednesday, Thursday, Friday, Saturday",
+      "consultationFee": "3400 BDT"
+    },
+    {
+      "id": 11,
+      "image": "https://i.ibb.co.com/GvHVRQPR/portrait-male-african-american-professional-possibly-business-executive-corporate-ceo-finance-attorn.webp",
+      "name": "Tyrone Davis",
+      "speciality": "Labor-law",
+      "experience": "9+ years experience",
+      "licenseNumber": "BD66-2211",
+      "availability": "Sunday, Monday, Tuesday, Wednesday, Thursday",
+      "consultationFee": "3200 BDT"
+    },
+    {
+      "id": 12,
+      "image": "https://i.ibb.co.com/N6sH2JmN/istockphoto-104821116-612x612.jpg",
+      "name": "Kofi Adeniran",
+      "speciality": "International-law",
+      "experience": "15+ years experience",
+      "licenseNumber": "BD77-3141",
+      "availability": "Monday, Tuesday, Wednesday",
+      "consultationFee": "5000 BDT"
+    }
+  ]
+  
