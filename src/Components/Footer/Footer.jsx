@@ -1,11 +1,42 @@
-import React from 'react';
+import React from "react";
+import { NavLink } from "react-router";
+import logo from './../../assets/logo.png'
+import { FaFacebook, FaLinkedin, FaXTwitter, FaYoutube } from "react-icons/fa6";
 
 const Footer = () => {
-    return (
-        <div>
-            <h3>THis is footer</h3>
+  return (
+    <footer className="footer py-8 footer-center sm:footer-horizontal bg-neutral text-neutral-content">
+      <div className="flex items-center gap-1 text-white">
+        <img src={logo} alt="" className="w-8 h-8 text-white" />
+        <div className="text-2xl font-bold">
+          <NavLink to={"/"}>Law.BD</NavLink>
         </div>
-    );
+      </div>
+      <ul className="md:flex text-white gap-10">
+        <li>
+          <NavLink to={"/"}>Home</NavLink>
+        </li>
+        <li>
+          <NavLink to={"/blogs"}>Blogs</NavLink>
+        </li>
+        <li>
+          <NavLink to={"/bookings"}>My-Bookings</NavLink>
+        </li>
+        <li>
+          <NavLink to={"/contact"}>Contact US</NavLink>
+        </li>
+      </ul>
+      <nav className="border-t border-gray-400 border-dashed w-full py-4">
+        <div className="grid grid-flow-col gap-4 items-center">
+          <a href=""><FaFacebook size={25} className="text-white"/></a>
+          <a href=""><FaLinkedin size={25} className="text-white"/></a>
+          <a href=""><FaXTwitter size={25} className="text-white"/></a>
+          <a href=""><FaYoutube size={30} className="text-white"/></a>
+           
+        </div>
+      </nav>
+    </footer>
+  );
 };
 
 export default Footer;
