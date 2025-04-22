@@ -3,9 +3,9 @@ import { BiRegistered } from 'react-icons/bi';
 import {} from "react-icons/fa6";
 import { Link } from 'react-router';
 
+
 const Lawyer = ({lawyer}) => {
-    const {image, name, speciality, licenseNumber, experience} = lawyer; 
-    console.log(lawyer)
+    const {image, name, speciality, licenseNumber, experience, id} = lawyer; 
     return (
 <div className=" bg-white  max-w-lg text-black border border-blue-100 rounded-2xl shadow">
   <div className="flex p-4 gap-4 items-center">
@@ -24,7 +24,7 @@ const Lawyer = ({lawyer}) => {
         <span><BiRegistered></BiRegistered></span>
         <small>License No: {licenseNumber}</small>
         </div>
-        <button className='btn w-full btn-outline mt-2 rounded-full text-blue-600'><Link to={'/details'}>View Details</Link></button>
+        <button className='btn w-full btn-outline hover:bg-green-500 hover:text-white mt-2 rounded-full text-blue-600'><Link to={`/details/${id}`}>View Details</Link></button>
     </div>
   </div>
 </div>

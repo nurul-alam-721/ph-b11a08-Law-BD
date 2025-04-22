@@ -6,6 +6,7 @@ import Lawyer from '../Laywer/Lawyer';
 
 const Home = () => {
     const data = useLoaderData();
+    console.log(data)
     return (
         <div>
           <Banner></Banner>

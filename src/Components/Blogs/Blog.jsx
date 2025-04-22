@@ -1,5 +1,4 @@
 import React from "react";
-import './blog.css'
 
 const Blog = ({ ques }) => {
   const { question, answer, date } = ques;
