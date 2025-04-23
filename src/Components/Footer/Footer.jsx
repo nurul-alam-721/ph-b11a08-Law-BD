@@ -5,7 +5,7 @@ import { FaFacebook, FaLinkedin, FaXTwitter, FaYoutube } from "react-icons/fa6";
 
 const Footer = () => {
   return (
-    <footer className="footer py-8 footer-center sm:footer-horizontal bg-neutral text-neutral-content">
+    <footer className="footer footer-center py-8 sm:footer-horizontal bg-neutral text-neutral-content">
       <div className="flex items-center gap-1 text-white">
         <img src={logo} alt="" className="w-8 h-8 text-white" />
         <div className="text-2xl font-bold">

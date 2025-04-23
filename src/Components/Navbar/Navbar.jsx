@@ -7,7 +7,7 @@ const Navbar = () => {
         <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/'}>Home</NavLink></li>
         <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/bookings'}>My-Bookings</NavLink></li>
         <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/blogs'}>Blogs</NavLink></li>
-        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/contact'}>Contact US</NavLink></li>
+        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/contacts'}>Contact US</NavLink></li>
     </ul>
     return (
         <div className="navbar shadow-sm plus-jakarta-font">

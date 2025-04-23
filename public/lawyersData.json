@@ -7,7 +7,7 @@
       "experience": "10+ years experience",
       "licenseNumber": "BD12-4500",
       "availability": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "consultationFee": "3500 BDT"
+      "consultationFee": "3500"
     },
     {
       "id": 2,
@@ -17,7 +17,7 @@
       "experience": "8+ years experience",
       "licenseNumber": "BD34-9821",
       "availability": "Sunday, Monday, Tuesday, Wednesday, Thursday",
-      "consultationFee": "4000 BDT"
+      "consultationFee": "4000"
     },
     {
       "id": 3,
@@ -27,7 +27,7 @@
       "experience": "12+ years experience",
       "licenseNumber": "BD56-7789",
       "availability": "Monday, Tuesday, Wednesday",
-      "consultationFee": "3800 BDT"
+      "consultationFee": "3800"
     },
     {
       "id": 4,
@@ -37,7 +37,7 @@
       "experience": "9+ years experience",
       "licenseNumber": "BD78-6611",
       "availability": "Tuesday, Wednesday, Thursday, Friday",
-      "consultationFee": "3700 BDT"
+      "consultationFee": "3700"
     },
     {
       "id": 5,
@@ -47,7 +47,7 @@
       "experience": "11+ years experience",
       "licenseNumber": "BD90-3412",
       "availability": "Sunday, Monday, Tuesday",
-      "consultationFee": "4200 BDT"
+      "consultationFee": "4200"
     },
     {
       "id": 6,
@@ -57,7 +57,7 @@
       "experience": "7+ years experience",
       "licenseNumber": "BD11-2233",
       "availability": "Monday, Tuesday, Wednesday, Thursday",
-      "consultationFee": "3900 BDT"
+      "consultationFee": "3900"
     },
     {
       "id": 7,
@@ -67,7 +67,7 @@
       "experience": "13+ years experience",
       "licenseNumber": "BD22-5566",
       "availability": "Wednesday, Thursday, Friday",
-      "consultationFee": "3400 BDT"
+      "consultationFee": "3400"
     },
     {
       "id": 8,
@@ -77,7 +77,7 @@
       "experience": "6+ years experience",
       "licenseNumber": "BD33-8899",
       "availability": "Sunday, Monday, Tuesday, Wednesday",
-      "consultationFee": "3300 BDT"
+      "consultationFee": "3300"
     },
     {
       "id": 9,
@@ -87,7 +87,7 @@
       "experience": "14+ years experience",
       "licenseNumber": "BD44-6677",
       "availability": "Monday, Tuesday, Wednesday, Thursday, Friday",
-      "consultationFee": "3500 BDT"
+      "consultationFee": "3500"
     },
     {
       "id": 10,
@@ -97,7 +97,7 @@
       "experience": "10+ years experience",
       "licenseNumber": "BD55-4321",
       "availability": "Tuesday, Wednesday, Thursday, Friday, Saturday",
-      "consultationFee": "3400 BDT"
+      "consultationFee": "3400"
     },
     {
       "id": 11,
@@ -107,7 +107,7 @@
       "experience": "9+ years experience",
       "licenseNumber": "BD66-2211",
       "availability": "Sunday, Monday, Tuesday, Wednesday, Thursday",
-      "consultationFee": "3200 BDT"
+      "consultationFee": "3200"
     },
     {
       "id": 12,
@@ -117,7 +117,7 @@
       "experience": "15+ years experience",
       "licenseNumber": "BD77-3141",
       "availability": "Monday, Tuesday, Wednesday",
-      "consultationFee": "5000 BDT"
+      "consultationFee": "5000"
     }
   ]
   

@@ -5,7 +5,7 @@ import Blog from './Blog';
 const Blogs = () => {
     const questions = useLoaderData();
     return (
-        <div>
+        <div className='py-5'>
            {
             questions.map(ques=> <Blog key={ques.id} ques={ques}></Blog>)
            }

@@ -8,12 +8,14 @@ import LawyerDetails from './Components/LawyerDetails/LawyerDetails';
 import Bookings from './Components/Bookings/Bookings';
 import Root from './Root/Root';
 import Home from './Components/Home/Home'
+import Error from './Error/Error';
 
 
 const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
+    errorElement: Error,
     children: [
       {
         index: true,
@@ -28,11 +30,15 @@ const router = createBrowserRouter([
       {
         path: '/details/:id',
         loader: () => fetch('/lawyersData.json').then(res => res.json()),
-        Component: LawyerDetails
+        Component: LawyerDetails,
       },
       {
         path: '/bookings',
         Component: Bookings
+      },
+      {
+        path: '/*',
+        Component: Error
       }
     ]
   }

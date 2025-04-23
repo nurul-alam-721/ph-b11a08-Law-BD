@@ -9,7 +9,18 @@ const LawyerDetails = () => {
   const { id } = useParams();
   const lawyerData = useLoaderData();
   const singleData = lawyerData.find((lawyer) => lawyer.id === parseInt(id));
-  const notify = () => toast.success(`Appoint Sheduled for ${name} successfully!`);
+  const HandleAppointNow = () => {
+    const appointment = {
+      id,
+      name,
+      speciality,
+      consultationFee
+    };
+    const existing = JSON.parse(localStorage.getItem('appointments')) || [];
+    localStorage.setItem('appointments', JSON.stringify([...existing, appointment]));
+  
+    toast.success(`Appointment scheduled for ${name} successfully!`);
+  };
 
   const {
     name,
@@ -25,7 +36,7 @@ const LawyerDetails = () => {
 
   return (
     <div>
-      <div className="text-center max-w-2xl mx-auto mt-8">
+      <div className="text-center max-w-2xl mx-auto my-8">
         <h3 className="text-black font-bold text-3xl">
           Lawyer’s Profile Details
         </h3>
@@ -76,14 +87,16 @@ const LawyerDetails = () => {
       <div>
       <div className="flex w-full flex-col text-black">
         <h3 className="text-2xl font-bold text-center">Book an Appointment</h3>
-      <div className="flex justify-between py-6 border-t my-4 px-8 border-b border-dashed">
+      <div className="flex justify-between py-6 border-t my-4 px-30 border-b border-dashed">
         <h3>Availability</h3>
         <h3 className="text-cyan-500 font-semibold">Lawyer available today</h3>
       </div>
       <div className="text-amber-400 flex items-center gap-1 my-4">
       <BiError /> <p>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
-      </div> <Link to={'/bookings'}> <button onClick={notify} className="btn bg-green-600 w-full rounded-full border-0">Book Appointment Now</button></Link>
-      
+      </div>
+      <div>
+      <Link to={'/bookings'}> <button onClick={HandleAppointNow} className="btn bg-green-600 w-full rounded-full border-0 mb-8">Book Appointment Now</button></Link>
+      </div>
       </div>
     
       </div>

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import Banner from '../Banner/Banner';
 import { useLoaderData } from 'react-router-dom';
 import Lawyer from '../Lawyer/Lawyer';
+import Counters from '../Counters/Counters';
 
 const Home = () => {
     const data = useLoaderData();
@@ -29,6 +30,7 @@ const Home = () => {
             </div>
           <div className='flex justify-center'>  <button onClick={()=>setShowAll(prv=>!prv)} className='text-white btn bg-green-500 rounded-full px-4 py-2 font-bold text-xl border-0'>{!showAll? 'Show All' : 'Show Less'}</button></div>
           </div>
+         <Counters></Counters>
         </div>
     );
 };

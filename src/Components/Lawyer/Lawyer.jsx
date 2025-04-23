@@ -6,7 +6,7 @@ import { Link } from 'react-router';
 const Lawyer = ({lawyer}) => {
     const {image, name, speciality, licenseNumber, experience, id} = lawyer; 
     return (
-<div className=" bg-white  max-w-lg text-black border border-blue-100 rounded-2xl shadow">
+<div className=" bg-white  max-w-xl text-black border border-blue-100 rounded-2xl shadow">
   <div className="flex p-4 gap-4 items-center">
     <img
       src={image}
