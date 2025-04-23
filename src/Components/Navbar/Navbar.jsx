@@ -34,7 +34,7 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end">
-          <a className="btn bg-green-600 rounded-full">Contact Now</a>
+          <a className="btn bg-green-600 rounded-full border-0">Contact Now</a>
         </div>
       </div>
     );

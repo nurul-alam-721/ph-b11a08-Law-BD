@@ -9,7 +9,7 @@ const LawyerDetails = () => {
   const { id } = useParams();
   const lawyerData = useLoaderData();
   const singleData = lawyerData.find((lawyer) => lawyer.id === parseInt(id));
-  const notify = () => toast(`Appoint Sheduled for ${name} successfully!`);
+  const notify = () => toast.success(`Appoint Sheduled for ${name} successfully!`);
 
   const {
     name,

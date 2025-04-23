@@ -1,6 +1,5 @@
 import React from 'react';
 import { BiRegistered } from 'react-icons/bi';
-import {} from "react-icons/fa6";
 import { Link } from 'react-router';
 
 
