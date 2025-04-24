@@ -28,7 +28,7 @@ const Home = () => {
             <div className='grid md:grid-cols-2 gap-6 py-6'>
             {displayLawyers.map(lawyer => <Lawyer key={lawyer.id} lawyer={lawyer}></Lawyer>)}
             </div>
-          <div className='flex justify-center'>  <button onClick={()=>setShowAll(prv=>!prv)} className='text-white btn bg-green-500 rounded-full px-4 py-2 font-bold text-xl border-0'>{!showAll? 'Show All' : 'Show Less'}</button></div>
+          <div className='flex justify-center'>  <button onClick={()=>setShowAll(prv=>!prv)} className='text-white btn bg-green-600 rounded-full px-4 py-2 font-bold text-xl border-0'>{!showAll? 'View All Lawyer' : 'Show Less'}</button></div>
           </div>
          <Counters></Counters>
         </div>

@@ -3,12 +3,23 @@ import { NavLink } from 'react-router';
 import logo from './../../assets/logo.png'
 
 const Navbar = () => {
-    const navLinks = <ul className='md:flex md:text-black text-md'>
-        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/'}>Home</NavLink></li>
-        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/bookings'}>My-Bookings</NavLink></li>
-        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/blogs'}>Blogs</NavLink></li>
-        <li><NavLink className={({ isActive }) => (isActive && 'text-blue-600')} to={'/contacts'}>Contact US</NavLink></li>
+  const navLinks = (
+    <ul className='md:flex md:text-black text-md'>
+      <li>
+        <NavLink className={`isActive && 'text-blue-600' to="/"`}>Home</NavLink>
+      </li>
+      <li>
+        <NavLink className={`isActive && 'text-blue-600' to="/bookings"`}>My-Bookings</NavLink>
+      </li>
+      <li>
+        <NavLink className={`isActive && 'text-blue-600' to="/blogs"`}>Blogs</NavLink>
+      </li>
+      <li>
+        <NavLink className={`isActive && 'text-blue-600' to="/contacts"`}>Contact US</NavLink>
+      </li>
     </ul>
+  );
+  
     return (
         <div className="navbar shadow-sm plus-jakarta-font">
         <div className="navbar-start">

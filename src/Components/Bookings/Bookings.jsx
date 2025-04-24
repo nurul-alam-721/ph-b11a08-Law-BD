@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { toast } from 'react-toastify';
 import RechartsBar from '../RechartsBar/RechartsBar';
-
+import { Link } from 'react-router';
 
 const Bookings = () => {
   const [appointments, setAppointments] = useState([]);
@@ -20,19 +20,23 @@ const Bookings = () => {
 
   return (
     <div>
-      {
-         appointments.map(appointment=> <RechartsBar appointment={appointment}></RechartsBar> )
-      }
-      <div className="max-w-3xl mx-auto p-4 text-black">
-      <div className="text-center py-8 space-y-2">
-        <h3 className="text-3xl text-black font-bold">My Today Appointments</h3>
-        <small className="text-gray-600">
-          Our platform connects you with verified, experienced lawyers across various specialties — all at your convenience.
-        </small>
-      </div>
 
+    <div>
+    {
+    appointments.length > 0 && (
+        <RechartsBar appointments={appointments} />
+      ) 
+   }
+
+    </div>
+      <div className="max-w-5xl mx-auto p-4 text-black">
+    
       {appointments.length === 0 ? (
-        <p className="text-center text-black text-3xl font-bold">No appointments found.</p>
+       <div className='text-center space-y-2'>
+          <p className="text-center text-black text-3xl font-bold">You have not booked any appointment yet</p>
+          <small className='text-gray-500'>Our platform connects you with verified experienced Lawyers across various specialities - all at your convenience</small> <br />
+         <Link to={'/'}> <button className='btn bg-green-600 rounded-full border-0 text-white mt-4'>Book an Appointment</button></Link>
+       </div>
       ) : (
         appointments.map((appt, index) => (
           <div key={index} className="border border-gray-200 p-4 rounded-xl shadow my-4">
