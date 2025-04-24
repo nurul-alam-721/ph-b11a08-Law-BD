@@ -107,8 +107,7 @@ const LawyerDetails = () => {
         <div>
           <button
             onClick={HandleAppointNow}
-            className="btn bg-green-500 w-full rounded-full border-0 mb-8"
-          >
+            className="btn bg-green-500 w-full rounded-full border-0 mb-8">
             Book Appointment Now
           </button>
         </div>
