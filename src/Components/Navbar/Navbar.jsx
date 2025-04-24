@@ -8,7 +8,7 @@ const Navbar = () => {
       <li><NavLink to="/" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Home</NavLink></li>
      <li><NavLink to="/bookings" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>My-Bookings</NavLink></li>
       <li><NavLink to="/blogs" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Blogs</NavLink></li>
-      <li><NavLink to="/contacts" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Contact US</NavLink></li>
+      <li><NavLink to="/contacts" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Contact Us</NavLink></li>
   </ul>
   
   );
@@ -18,7 +18,7 @@ const Navbar = () => {
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
-              <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
             </div>
             <ul
               tabIndex={0}
@@ -26,7 +26,7 @@ const Navbar = () => {
              {navLinks}
             </ul>
           </div>
-          <div className='flex items-center gap-1'>
+          <div className='hidden items-center gap-1 md:flex'>
             <img src={logo} alt="" className='w-8 h-8'/>
             <div className='text-2xl font-bold text-black'><NavLink to={'/'}>Law.BD</NavLink></div>
           </div>
@@ -38,7 +38,7 @@ const Navbar = () => {
           </ul>
         </div>
         <div className="navbar-end">
-          <a className="btn bg-green-500 text-lg rounded-full border-0">Contact Now</a>
+          <a className="btn bg-green-500 md:text-lg rounded-full border-0">Contact Now</a>
         </div>
       </div>
     );

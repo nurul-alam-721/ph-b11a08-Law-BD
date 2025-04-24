@@ -16,7 +16,7 @@ const Footer = () => {
          <li><NavLink to="/" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Home</NavLink></li>
         <li><NavLink to="/bookings" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>My-Bookings</NavLink></li>
         <li><NavLink to="/blogs" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Blogs</NavLink></li>
-        <li><NavLink to="/contacts" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Contact US</NavLink></li>
+        <li><NavLink to="/contacts" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Contact Us</NavLink></li>
           </ul>
           <div className="border-t border-gray-400 border-dashed w-full py-4">
   <div className="grid grid-flow-col gap-4 items-center">
