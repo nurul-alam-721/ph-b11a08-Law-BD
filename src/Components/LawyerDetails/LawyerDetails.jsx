@@ -1,33 +1,13 @@
 import React from "react";
 import { useLoaderData, useNavigate, useParams } from "react-router";
-import { BiRegistered } from "react-icons/bi";
-import { BiError } from "react-icons/bi";
+import { BiRegistered, BiError } from "react-icons/bi";
 import { toast } from 'react-toastify';
 
 const LawyerDetails = () => {
-  
   const { id } = useParams();
   const lawyerData = useLoaderData();
   const navigate = useNavigate();
   const singleData = lawyerData.find((lawyer) => lawyer.id === parseInt(id));
-
- const HandleAppointNow = () => {
-  const appointment = { id, name, speciality, consultationFee };
-
-  const existing = JSON.parse(localStorage.getItem('appointments'));
-
-  const alreadyExists = existing.find(app => app.id === appointment.id);
-
-  const updateAppointment = JSON.stringify([...existing, appointment]);
-
-  if (!alreadyExists) {
-    localStorage.setItem('appointments', updateAppointment);
-    toast.success(`Appointment scheduled for ${name} successfully!`);
-    navigate('/bookings');
-  } else {
-    toast.error(`Appointment for ${name} is already scheduled today.`);
-  }
-};
 
   const {
     name,
@@ -38,6 +18,23 @@ const LawyerDetails = () => {
     consultationFee,
     availability,
   } = singleData;
+
+  const HandleAppointNow = () => {
+    const appointment = { id, name, speciality, consultationFee };
+
+    const existing = JSON.parse(localStorage.getItem('appointments')) || [];
+
+    const alreadyExists = existing.find(app => app.id === appointment.id);
+
+    if (!alreadyExists) {
+      const updateAppointment = JSON.stringify([...existing, appointment]);
+      localStorage.setItem('appointments', updateAppointment);
+      toast.success(`Appointment scheduled for ${name} successfully!`);
+      navigate('/bookings');
+    } else {
+      toast.error(`Appointment for ${name} is already scheduled today.`);
+    }
+  };
 
   const days = availability.split(",");
 
@@ -53,10 +50,12 @@ const LawyerDetails = () => {
           and tailored solutions to meet every client’s unique needs.
         </small>
       </div>
-      <div className="flex p-4 gap-6 items-center text-gray-600 max-w-4xl  border-2 border-blue-100 rounded-2xl shadow mx-auto my-4">
+
+      <div className="flex p-4 gap-6 items-center text-gray-600 max-w-4xl border-2 border-blue-100 rounded-2xl shadow mx-auto my-4">
         <img
           src={image}
-          className="h-52 w-52 object-cover rounded-xl shadow-xl "
+          className="h-52 w-52 object-cover rounded-xl shadow-xl"
+          alt="Lawyer"
         />
         <div className="space-y-2">
           <div className="flex gap-2">
@@ -69,20 +68,21 @@ const LawyerDetails = () => {
             <p>{speciality}</p>
             <div className="flex items-center gap-1">
               <span>
-                <BiRegistered></BiRegistered>
+                <BiRegistered />
               </span>
               <small>License No: {licenseNumber}</small>
             </div>
           </div>
           <div className="flex gap-4 flex-wrap items-center">
-          <p className="font-semibold">Availability</p>
-            {
-            days.map((day, index) => (
-              <button key={index} className="text-amber-500 border-1 bg-amber-50 rounded-full px-3 py-1 shadow hover:bg-green-200 hover:text-black">
+            <p className="font-semibold">Availability</p>
+            {days.map((day, index) => (
+              <button
+                key={index}
+                className="text-amber-500 border-1 bg-amber-50 rounded-full px-3 py-1 shadow hover:bg-green-200 hover:text-black"
+              >
                 {day}
               </button>
-            ))
-            }
+            ))}
           </div>
           <p className="font-semibold">
             Consultation Fee:{" "}
@@ -91,23 +91,27 @@ const LawyerDetails = () => {
         </div>
       </div>
 
-      <div>
       <div className="flex w-full flex-col text-black">
         <h3 className="text-2xl font-bold text-center">Book an Appointment</h3>
-      <div className="flex justify-between py-6 border-t my-4 px-30 border-b border-dashed">
-        <h3>Availability</h3>
-        <h3 className="text-cyan-500 font-semibold">Lawyer available today</h3>
-      </div>
-      <div className="text-amber-400 flex items-center gap-1 my-4">
-      <BiError /> <p>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
-      </div>
-      <div>
-      <button onClick={HandleAppointNow} className="btn bg-green-500 w-full rounded-full border-0 mb-8">
-      Book Appointment Now
-    </button>
-      </div>
-      </div>
-    
+        <div className="flex justify-between py-6 border-t my-4 px-30 border-b border-dashed">
+          <h3>Availability</h3>
+          <h3 className="text-cyan-500 font-semibold">Lawyer available today</h3>
+        </div>
+        <div className="text-amber-400 flex items-center gap-1 my-4">
+          <BiError />
+          <p>
+            Due to high patient volume, we are currently accepting appointments
+            for today only. We appreciate your understanding and cooperation.
+          </p>
+        </div>
+        <div>
+          <button
+            onClick={HandleAppointNow}
+            className="btn bg-green-500 w-full rounded-full border-0 mb-8"
+          >
+            Book Appointment Now
+          </button>
+        </div>
       </div>
     </div>
   );

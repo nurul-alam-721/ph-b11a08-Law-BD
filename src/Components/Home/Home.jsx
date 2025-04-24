@@ -14,7 +14,6 @@ const Home = () => {
       }
       else{
         setDisplayLawyers(data.slice(0, 6));  
-        window.scrollTo(0, 400);
       }
     }, [data, showAll])
     return (
