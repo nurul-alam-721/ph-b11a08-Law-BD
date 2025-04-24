@@ -4,7 +4,7 @@ import logo from './../../assets/logo.png'
 
 const Navbar = () => {
   const navLinks = (
-    <ul className='md:flex md:text-black lg:text-lg md:text-md'>
+    <ul className='md:flex text-white md:text-black lg:text-lg md:text-md'>
      <li><NavLink to="/" className={({ isActive }) => isActive && 'text-blue-600'}>Home</NavLink></li>
       <li><NavLink to="/bookings" className={({ isActive }) => isActive && 'text-blue-600'}>My-Bookings</NavLink></li>
       <li><NavLink to="/blogs" className={({ isActive }) => isActive && 'text-blue-600'}>Blogs</NavLink></li>
@@ -14,7 +14,7 @@ const Navbar = () => {
   );
   
     return (
-        <div className="navbar px-16 bg-white border-gray-100  text-black border-b shadow-sm plus-jakarta-font">
+        <div className="navbar px-8 md:px-16 bg-white border-gray-100  text-black border-b shadow-sm plus-jakarta-font">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -22,7 +22,7 @@ const Navbar = () => {
             </div>
             <ul
               tabIndex={0}
-              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-44 p-2 shadow">
              {navLinks}
             </ul>
           </div>
@@ -33,7 +33,7 @@ const Navbar = () => {
         
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1 flex">
+          <ul className="menu menu-horizontal px-1">
            {navLinks}
           </ul>
         </div>

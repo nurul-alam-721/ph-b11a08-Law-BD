@@ -13,7 +13,7 @@ const Error = () => {
             src={erroBg}
             className="w-full h-full object-contain"
           />
-          <div className="absolute ml-30 mt-66 md:mt-76 md:ml-70 lg:ml-80 lg:mt-80">
+          <div className="absolute ml-56 mt-76 md:mt-84 md:ml-70 lg:ml-72 lg:mt-84">
           <button className="btn btn-primary  md:text-sm px-4 rounded-full md:px-4">
             <Link to={'/'}>Go to Home</Link>
             </button>

@@ -18,14 +18,23 @@ const Footer = () => {
             <li><NavLink to="/blogs" className={({ isActive }) => isActive && 'text-blue-600'}>Blogs</NavLink></li>
             <li><NavLink to="/contacts" className={({ isActive }) => isActive && 'text-blue-600'}>Contact US</NavLink></li>
           </ul>
-      <div className="border-t border-gray-400 border-dashed w-full py-4">
-        <div className="grid grid-flow-col gap-4 items-center">
-          <a href="https://web.facebook.com/nurul.alam.480550"><FaFacebook size={25} className="text-white"/></a>
-          <a href="https://www.linkedin.com/in/nurul-alam-8988b1361/"><FaLinkedin size={25} className="text-white"/></a>
-          <a href=""><FaXTwitter size={25} className="text-white"/></a>
-          <a href="https://www.youtube.com/"><FaYoutube size={30} className="text-white"/></a> 
-        </div>
-      </div>
+          <div className="border-t border-gray-400 border-dashed w-full py-4">
+  <div className="grid grid-flow-col gap-4 items-center">
+    <a href="https://web.facebook.com/nurul.alam.480550">
+      <FaFacebook size={25} className="text-blue-600" />
+    </a>
+    <a href="https://www.linkedin.com/in/nurul-alam-8988b1361/">
+      <FaLinkedin size={25} className="text-blue-600" />
+    </a>
+    <a href="https://twitter.com/">
+      <FaXTwitter size={25} className="text-white" />
+    </a>
+    <a href="https://www.youtube.com/">
+      <FaYoutube size={30} className="text-red-600" />
+    </a>
+  </div>
+</div>
+
     </footer>
   );
 };
