@@ -1,6 +1,6 @@
 import React from 'react';
 import { BiRegistered } from 'react-icons/bi';
-import { Link } from 'react-router';
+import { Link } from 'react-router-dom';
 
 
 const Lawyer = ({lawyer}) => {
@@ -23,7 +23,9 @@ const Lawyer = ({lawyer}) => {
         <span><BiRegistered></BiRegistered></span>
         <small>License No: {licenseNumber}</small>
         </div>
-        <button className='btn w-full btn-outline hover:bg-green-500 hover:text-white mt-2 rounded-full text-blue-600'><Link to={`/details/${id}`}>View Details</Link></button>
+        <Link to={`/details/${id}`} className='btn w-full btn-outline hover:bg-green-500 hover:text-white mt-2 py-2 rounded-full text-blue-600 block text-center'>
+        View Details
+      </Link>
     </div>
   </div>
 </div>

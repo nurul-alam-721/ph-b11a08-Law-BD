@@ -24,7 +24,7 @@ const RechartsBar = ({ appointments }) => {
 
   return (
     <div>
-      <div  className='flex mx-auto justify-center mt-8'>
+      <div  className='flex mx-auto justify-center mt-8 text-black'>
       <BarChart
         width={900}
         height={350}

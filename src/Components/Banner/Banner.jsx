@@ -11,7 +11,7 @@ const Banner = () => {
   }}
 >
 
-  <div className="hero-content text-neutral-content text-center bg-blend-overlay plus-jakarta-font">
+  <div className="hero-content text-neutral-content text-center bg-blend-overlay">
     <div className="max-w-3xl">
       <h1 className="mb-5 text-2xl md:text-3xl lg:text-4xl font-bold">It avoids subjective claims or exaggeration that might raise red flags legally</h1>
       <small className="mb-5">

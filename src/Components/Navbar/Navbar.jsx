@@ -5,16 +5,16 @@ import logo from './../../assets/logo.png'
 const Navbar = () => {
   const navLinks = (
     <ul className='md:flex text-white md:text-black lg:text-lg md:text-md'>
-     <li><NavLink to="/" className={({ isActive }) => isActive && 'text-blue-600'}>Home</NavLink></li>
-      <li><NavLink to="/bookings" className={({ isActive }) => isActive && 'text-blue-600'}>My-Bookings</NavLink></li>
-      <li><NavLink to="/blogs" className={({ isActive }) => isActive && 'text-blue-600'}>Blogs</NavLink></li>
-      <li><NavLink to="/contacts" className={({ isActive }) => isActive && 'text-blue-600'}>Contact US</NavLink></li>
+      <li><NavLink to="/" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Home</NavLink></li>
+     <li><NavLink to="/bookings" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>My-Bookings</NavLink></li>
+      <li><NavLink to="/blogs" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Blogs</NavLink></li>
+      <li><NavLink to="/contacts" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Contact US</NavLink></li>
   </ul>
   
   );
   
     return (
-        <div className="navbar px-8 md:px-16 bg-white border-gray-100  text-black border-b shadow-sm plus-jakarta-font">
+        <div className="navbar px-8 md:px-16 bg-white border-gray-100  text-black border-b shadow-sm">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

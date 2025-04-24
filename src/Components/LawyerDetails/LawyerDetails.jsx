@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, useLoaderData, useNavigate, useParams } from "react-router";
+import { useLoaderData, useNavigate, useParams } from "react-router";
 import { BiRegistered } from "react-icons/bi";
 import { BiError } from "react-icons/bi";
 import { toast } from 'react-toastify';

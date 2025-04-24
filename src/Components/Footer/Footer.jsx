@@ -1,7 +1,7 @@
 import React from "react";
 import { NavLink } from "react-router";
 import logo from './../../assets/logo-footer.png'
-import { FaFacebook, FaLinkedin, FaXTwitter, FaYoutube } from "react-icons/fa6";
+import { FaFacebook, FaInstagram, FaLinkedin, FaXTwitter, FaYoutube } from "react-icons/fa6";
 
 const Footer = () => {
   return (
@@ -13,10 +13,10 @@ const Footer = () => {
         </div>
       </div>
          <ul className='md:flex space-y-0 text-white text-lg gap-10'>
-            <li><NavLink to="/" className={({ isActive }) => isActive && 'text-blue-600'}>Home</NavLink></li>
-            <li><NavLink to="/bookings" className={({ isActive }) => isActive && 'text-blue-600'}>My-Bookings</NavLink></li>
-            <li><NavLink to="/blogs" className={({ isActive }) => isActive && 'text-blue-600'}>Blogs</NavLink></li>
-            <li><NavLink to="/contacts" className={({ isActive }) => isActive && 'text-blue-600'}>Contact US</NavLink></li>
+         <li><NavLink to="/" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Home</NavLink></li>
+        <li><NavLink to="/bookings" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>My-Bookings</NavLink></li>
+        <li><NavLink to="/blogs" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Blogs</NavLink></li>
+        <li><NavLink to="/contacts" className={({ isActive }) => isActive ? 'text-blue-600' : ''}>Contact US</NavLink></li>
           </ul>
           <div className="border-t border-gray-400 border-dashed w-full py-4">
   <div className="grid grid-flow-col gap-4 items-center">
@@ -26,11 +26,8 @@ const Footer = () => {
     <a href="https://www.linkedin.com/in/nurul-alam-8988b1361/">
       <FaLinkedin size={25} className="text-blue-600" />
     </a>
-    <a href="https://twitter.com/">
-      <FaXTwitter size={25} className="text-white" />
-    </a>
-    <a href="https://www.youtube.com/">
-      <FaYoutube size={30} className="text-red-600" />
+    <a href="https://www.instagram.com/nurulalam0404/">
+    <FaInstagram size={25} className="text-rose-500"></FaInstagram>
     </a>
   </div>
 </div>
