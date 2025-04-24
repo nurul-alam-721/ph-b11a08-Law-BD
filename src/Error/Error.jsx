@@ -1,10 +1,13 @@
 import React from 'react';
 import erroBg from '../assets/error.jpg'
 import { Link} from 'react-router';
+import Navbar from '../Components/Navbar/Navbar';
 
 const Error = () => {
     return (
-        <div className="flex justify-center items-center min-h-screen">
+       <div className='bg-white'>
+        <Navbar></Navbar>
+         <div className="flex justify-center items-center min-h-screen">
         <div className="relative w-full max-w-4xl h-[70vh] flex justify-center">
           <img
             src={erroBg}
@@ -17,6 +20,7 @@ const Error = () => {
           </div>
         </div>
       </div>
+       </div>
     );
 };
 

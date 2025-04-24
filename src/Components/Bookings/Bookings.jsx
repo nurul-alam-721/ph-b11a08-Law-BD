@@ -35,7 +35,7 @@ const Bookings = () => {
        <div className='text-center space-y-2'>
           <p className="text-center text-black text-3xl font-bold">You have not booked any appointment yet</p>
           <small className='text-gray-500'>Our platform connects you with verified experienced Lawyers across various specialities - all at your convenience</small> <br />
-         <Link to={'/'}> <button className='btn bg-green-600 rounded-full border-0 text-white mt-4'>Book an Appointment</button></Link>
+         <Link to={'/'}> <button className='btn bg-green-500 rounded-full border-0 text-white mt-4'>Book an Appointment</button></Link>
        </div>
       ) : (
         appointments.map((appt, index) => (
@@ -47,11 +47,9 @@ const Bookings = () => {
            </div>
             <p className='text-gray-600'>Appointment Fee: {appt.consultationFee}</p>
           </div>
-            <button
-              onClick={() => handleCancel(appt.id)}
-              className="mt-4 text-red-600 font-semibold border w-full rounded-full py-1 border-red-600 hover:bg-red-50"
-            >
-              Cancel Appointment
+            <button onClick={() => handleCancel(appt.id)}
+              className="mt-4 text-red-600 font-semibold border w-full rounded-full py-1 border-red-600 hover:bg-red-50">
+                Cancel Appointment
             </button>
           </div>
         ))

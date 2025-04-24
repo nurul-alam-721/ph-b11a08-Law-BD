@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, useLoaderData, useParams } from "react-router";
+import { Link, useLoaderData, useNavigate, useParams } from "react-router";
 import { BiRegistered } from "react-icons/bi";
 import { BiError } from "react-icons/bi";
 import { toast } from 'react-toastify';
@@ -8,19 +8,26 @@ const LawyerDetails = () => {
   
   const { id } = useParams();
   const lawyerData = useLoaderData();
+  const navigate = useNavigate();
   const singleData = lawyerData.find((lawyer) => lawyer.id === parseInt(id));
-  const HandleAppointNow = () => {
-    const appointment = {
-      id,
-      name,
-      speciality,
-      consultationFee
-    };
-    const existing = JSON.parse(localStorage.getItem('appointments')) || [];
-    localStorage.setItem('appointments', JSON.stringify([...existing, appointment]));
-  
+
+ const HandleAppointNow = () => {
+  const appointment = { id, name, speciality, consultationFee };
+
+  const existing = JSON.parse(localStorage.getItem('appointments'));
+
+  const alreadyExists = existing.find(app => app.id === appointment.id);
+
+  const updateAppointment = JSON.stringify([...existing, appointment]);
+
+  if (!alreadyExists) {
+    localStorage.setItem('appointments', updateAppointment);
     toast.success(`Appointment scheduled for ${name} successfully!`);
-  };
+    navigate('/bookings');
+  } else {
+    toast.error(`Appointment for ${name} is already scheduled today.`);
+  }
+};
 
   const {
     name,
@@ -95,7 +102,9 @@ const LawyerDetails = () => {
       <BiError /> <p>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
       </div>
       <div>
-      <Link to={'/bookings'}> <button onClick={HandleAppointNow} className="btn bg-green-600 w-full rounded-full border-0 mb-8">Book Appointment Now</button></Link>
+      <button onClick={HandleAppointNow} className="btn bg-green-500 w-full rounded-full border-0 mb-8">
+      Book Appointment Now
+    </button>
       </div>
       </div>
     

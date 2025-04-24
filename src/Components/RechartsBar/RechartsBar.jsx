@@ -18,7 +18,7 @@ const RechartsBar = ({ appointments }) => {
   const colors = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042', 'red', 'pink'];
 
   const data = appointments.map(appointment => ({
-    name: appointment.name,
+    Name: appointment.name,
     Fee: appointment.consultationFee
   }));
 
@@ -37,7 +37,7 @@ const RechartsBar = ({ appointments }) => {
         }}
       >
         <CartesianGrid strokeDasharray="3 3" />
-        <XAxis dataKey="name" />
+        <XAxis dataKey="Name" />
         <YAxis />
         <Tooltip />
         <Bar 
@@ -59,7 +59,7 @@ const RechartsBar = ({ appointments }) => {
         </small>
       </div>
      <div className='flex justify-center'>
-     <Link to={'/'}> <button className="btn bg-green-600 rounded-full border-0 mb-8">Book More Appointment</button></Link>
+     <Link to={'/'}> <button className="btn bg-green-500 rounded-full border-0 mb-8">Book More Appointment</button></Link>
      </div>
     </div>
   );
